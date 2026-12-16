@@ -10,21 +10,21 @@ resource "azurerm_function_app_flex_consumption" "function_app_flex_consumptions
   storage_authentication_type                    = each.value.storage_authentication_type
   storage_container_endpoint                     = each.value.storage_container_endpoint
   storage_container_type                         = each.value.storage_container_type
-  virtual_network_subnet_id                      = each.value.virtual_network_subnet_id
-  tags                                           = each.value.tags
-  storage_user_assigned_identity_id              = each.value.storage_user_assigned_identity_id
-  storage_access_key                             = each.value.storage_access_key
-  public_network_access_enabled                  = each.value.public_network_access_enabled
-  maximum_instance_count                         = each.value.maximum_instance_count
-  instance_memory_in_mb                          = each.value.instance_memory_in_mb
-  client_certificate_mode                        = each.value.client_certificate_mode
-  http_concurrency                               = each.value.http_concurrency
-  enabled                                        = each.value.enabled
-  webdeploy_publish_basic_authentication_enabled = each.value.webdeploy_publish_basic_authentication_enabled
-  client_certificate_exclusion_paths             = each.value.client_certificate_exclusion_paths
-  client_certificate_enabled                     = each.value.client_certificate_enabled
   app_settings                                   = each.value.app_settings
+  client_certificate_enabled                     = each.value.client_certificate_enabled
+  client_certificate_exclusion_paths             = each.value.client_certificate_exclusion_paths
+  client_certificate_mode                        = each.value.client_certificate_mode
+  enabled                                        = each.value.enabled
+  http_concurrency                               = each.value.http_concurrency
   https_only                                     = each.value.https_only
+  instance_memory_in_mb                          = each.value.instance_memory_in_mb
+  maximum_instance_count                         = each.value.maximum_instance_count
+  public_network_access_enabled                  = each.value.public_network_access_enabled
+  storage_access_key                             = each.value.storage_access_key
+  storage_user_assigned_identity_id              = each.value.storage_user_assigned_identity_id
+  tags                                           = each.value.tags
+  virtual_network_subnet_id                      = each.value.virtual_network_subnet_id
+  webdeploy_publish_basic_authentication_enabled = each.value.webdeploy_publish_basic_authentication_enabled
   zip_deploy_file                                = each.value.zip_deploy_file
 
   site_config {
